@@ -1,8 +1,6 @@
 # Manindra-skills.md
 
 
-# Skills & Knowledge Graph
-
 ```mermaid
 flowchart TB
     CORE(["FULL-STACK AI ENGINEER"])
