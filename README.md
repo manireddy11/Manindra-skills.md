@@ -1,4 +1,4 @@
-# Manindra-skills.md
+# MY-skills.md
 
 
 ```mermaid
